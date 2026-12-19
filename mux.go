@@ -59,6 +59,7 @@ import (
 //	package main
 //
 //	import (
+//		"html"
 //		"io"
 //		"net/http"
 //		"github.com/bmizerany/pat"
@@ -67,7 +68,7 @@ import (
 //
 //	// hello world, the web server
 //	func HelloServer(w http.ResponseWriter, req *http.Request) {
-//		io.WriteString(w, "hello, "+req.URL.Query().Get(":name")+"!\n")
+//		io.WriteString(w, "hello, "+html.EscapeString(req.URL.Query().Get(":name"))+"!\n")
 //	}
 //
 //	func main() {
